@@ -1,0 +1,77 @@
+[
+  {
+    "id": "neon-drift",
+    "name": "Neon Drift 3000",
+    "category": "Racing",
+    "description": "Experience the latest high-octane racing title now unblocked on the Void network.",
+    "iframeUrl": "https://example.com/games/neon-drift",
+    "thumbnail": "🏎️",
+    "rating": 4.9,
+    "isNew": true,
+    "isHero": true
+  },
+  {
+    "id": "astro-logic",
+    "name": "Astro-Logic",
+    "category": "Puzzle",
+    "description": "A mind-bending puzzle game set in deep space.",
+    "iframeUrl": "https://example.com/games/astro-logic",
+    "thumbnail": "🎮",
+    "rating": 4.8,
+    "isNew": true
+  },
+  {
+    "id": "iron-front",
+    "name": "Iron Front",
+    "category": "Action",
+    "description": "Tactical combat simulator with realistic physics.",
+    "iframeUrl": "https://example.com/games/iron-front",
+    "thumbnail": "⚔️",
+    "rating": 4.5
+  },
+  {
+    "id": "grid-craft",
+    "name": "Grid Craft",
+    "category": "Sandbox",
+    "description": "Build anything you can imagine in this voxel-based sandbox.",
+    "iframeUrl": "https://example.com/games/grid-craft",
+    "thumbnail": "🧱",
+    "rating": 4.9
+  },
+  {
+    "id": "synth-snake",
+    "name": "Synth Snake",
+    "category": "Retro",
+    "description": "The classic snake game reimagined with a synthwave aesthetic.",
+    "iframeUrl": "https://example.com/games/synth-snake",
+    "thumbnail": "🐍",
+    "rating": 4.2
+  },
+  {
+    "id": "void-runner",
+    "name": "Void Runner",
+    "category": "Action",
+    "description": "Run through the void and avoid obstacles in this fast-paced platformer.",
+    "iframeUrl": "https://example.com/games/void-runner",
+    "thumbnail": "🏃",
+    "rating": 4.7
+  },
+  {
+    "id": "chrome-arena",
+    "name": "Chrome Arena",
+    "category": "Multiplayer",
+    "description": "Battle other players in a neon-lit arena.",
+    "iframeUrl": "https://example.com/games/chrome-arena",
+    "thumbnail": "🏟️",
+    "rating": 4.6
+  },
+  {
+    "id": "bit-surfer",
+    "name": "Bit-Surfer",
+    "category": "Retro Arcade",
+    "description": "Surf through a digital world in this retro arcade game.",
+    "iframeUrl": "https://example.com/games/bit-surfer",
+    "thumbnail": "🏄",
+    "rating": 4.4
+  }
+]
